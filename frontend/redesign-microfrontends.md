@@ -19,8 +19,3 @@ Oversikt over hvilke mikrofrontender som krever ekstra oppfølging fra designer.
 | PAM                  | [pam-min-side-microfrontend](https://github.com/navikt/pam-min-side-microfrontend)                                       | pam                | Nei                      |
 | Pensjonskalkulator   | [pensjonskalkulator-microfrontend-ssr](https://github.com/navikt/pensjonskalkulator-microfrontend-ssr)                   | pensjonskalkulator | Nei                      |
 | Ungdomsprogramytelse | [ungdomsprogramytelse-innsyn-mikrofrontend-ssr](https://github.com/navikt/ungdomsprogramytelse-innsyn-mikrofrontend-ssr) | dusseldorf         | Nei                      |
-
-Teamene er hentet fra GitHub-teamene på hvert repo. Alle repoene har i tillegg teamet `min-side`, som er utelatt.
-
-1. Bare `min-side` har tilgang til repoet.
-2. Teamet ble ikke funnet. Må fylles inn.
