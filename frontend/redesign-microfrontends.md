@@ -1,6 +1,6 @@
 # Redesign av mikrofrontender
 
-Oversikt over hvilke mikrofrontender som krever ekstra oppfølging fra designer. Repoene er hentet fra [oversikten over frontend-applikasjoner](applications.md).
+Oversikt over hvilke mikrofrontender som krever ekstra oppfølging. Repoene er hentet fra [oversikten over frontend-applikasjoner](applications.md).
 
 | Mikrofrontend        | Repo                                                                                                                     | Team               | Trenger tilpasset design |
 |----------------------|--------------------------------------------------------------------------------------------------------------------------|--------------------|--------------------------|
